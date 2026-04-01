@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_task">Add Task</string>
+    <string name="additional_tasks">Additional Tasks</string>
+    <string name="app_name">Task Planner AI</string>
+    <string name="daily_plan">Daily Plan</string>
+    <string name="eisenhower_matrix">Eisenhower Matrix</string>
+    <string name="energy_level">Energy Level</string>
+    <string name="gemini_api_key">AIzaSyCv4ucyJQHcc-ZcTN3GsG3eJ8hvWrIPBoA</string>
+    <string name="generate_plan">Generate My Plan</string>
+    <string name="insights">Insights</string>
+    <string name="morning_checkin">Morning Check-In</string>
+    <string name="optimizations">Optimization Suggestions</string>
+    <string name="reflection">End-of-Day Reflection</string>
+    <string name="schedule">Schedule</string>
+    <string name="settings">Settings</string>
+    <string name="task_manager">Tasks</string>
+    <string name="top_priorities">Top 3 Priorities</string>
+    <string name="voice_summary">Voice Summary</string>
+    <string name="your_goals_today">Your Goals for Today</string>
+    <style name="Theme.TaskPlannerAI" parent="android:Theme.Black.NoTitleBar"/>
+</resources>
